@@ -1,4 +1,4 @@
-## Versão 201902 em 13/05/2019
+## # Versão 201902 em 13/05/2019
 
 * Ajuste no definição do período de acesso e inscrições de turmas fechadas 
 * Ajuste na alteração de valor de Pacotes
