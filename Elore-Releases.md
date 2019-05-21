@@ -1,3 +1,18 @@
+## #Versão 201904 em 21/05/2019
+
+* Ajustado os requisitos para prova quando habilitado trilha de conhecimento
+* Ajuste na atividade do tipo prova(simulado)
+* [Admin]Adicionada data de início nas atividades de turmas abertas
+* Adicionado menu Mensagens no perfil Tutor
+* Ajustes no Elore Pay
+* Conclusão da Parte 4/4 da API
+
+
+## # Versão 201903 em 17/05/2019
+
+* Criada a exibição de taxas no Elore Pay
+
+
 ## # Versão 201902 em 13/05/2019
 
 * Ajuste na definição do período de acesso e inscrições de turmas fechadas 
