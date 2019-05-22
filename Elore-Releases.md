@@ -1,3 +1,13 @@
+## #Versão 201904 em 22/05/2019
+
+* Incluído a opção Login com Facebook na primeira tela do login
+* Incluído o informativo sobre a extensão(.mp4) permitida no upload de vídeos
+* Ajuste no botão Fazer Inscrição no Mobile(configuração site para computador)
+* Ajuste nas atividades com programação de liberação em dias 
+* Alterada mensagem exibida quando todas as vagas do curso estão preenchidas
+* Ajustes no Elore Pay
+
+
 ## #Versão 201904 em 21/05/2019
 
 * Ajustado os requisitos para prova quando habilitado trilha de conhecimento
