@@ -15,7 +15,7 @@
 * [Admin]Adicionada data de início nas atividades de turmas abertas
 * Adicionado menu Mensagens no perfil Tutor
 * Ajustes no Elore Pay
-* Conclusão da Parte 4/4 da API
+* Conclusão da Parte 4/5 da API
 
 
 ## # Versão 201903 em 17/05/2019
