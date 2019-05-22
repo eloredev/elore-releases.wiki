@@ -1,4 +1,4 @@
-## #Versão 201904 em 22/05/2019
+## #Versão 201905 em 22/05/2019
 
 * Incluído a opção Login com Facebook na primeira tela do login
 * Incluído o informativo sobre a extensão(.mp4) permitida no upload de vídeos
