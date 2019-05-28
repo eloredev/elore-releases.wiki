@@ -1,3 +1,13 @@
+## #Versão 201906 em 27/05/2019
+
+* [Elore Pay]Adicionado opção Copiar Código de Barras na opção de pagamento Boleto
+* Adicionado a variável Professor para campos do certificado 
+* Criada possibilidade de visualizar modelo de prova associada a atividade
+* Criado possibilidade de notificar aluno na inscrição manual em pacote
+* Otimização do Robots.txt
+* Ajustes e melhorias técnicas
+
+
 ## #Versão 201905 em 22/05/2019
 
 * Incluído a opção Login com Facebook na primeira tela do login
