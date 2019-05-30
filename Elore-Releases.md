@@ -41,8 +41,8 @@
 * Ajuste na configuração da credencial de pagamento
 * Ajustes e melhorias no Elore Pay
 * Ajuste na visualização Mobile
-* Criado Novos Temas
-
+* Criado Novos Temas: Girassol, Nevoeiro, Coral, Salmão, Rústico, Era de ouro, Brilho das estrelas
+  
 ## # Versão 201901 em 06/05/2019
 
 * Pequenos ajustes e melhorias técnicas 
