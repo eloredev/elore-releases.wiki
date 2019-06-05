@@ -1,3 +1,9 @@
+## #Versão 201906 em 03/06/2019
+
+* Criada a possibilidade de exportar a Lista de Espera
+* Ajuste na ordenação das turmas do pacote
+
+
 ## #Versão 201906 em 27/05/2019
 
 * [Elore Pay]Adicionado opção Copiar Código de Barras na opção de pagamento Boleto
