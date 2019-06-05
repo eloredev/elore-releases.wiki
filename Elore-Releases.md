@@ -1,4 +1,4 @@
-## #Versão 201906 em 03/06/2019
+## #Versão 201907 em 03/06/2019
 
 * Criada a possibilidade de exportar a Lista de Espera
 * Ajuste na ordenação das turmas do pacote
