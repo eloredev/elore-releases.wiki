@@ -1,3 +1,10 @@
+## #Versão 201908 em 06/06/2019
+
+* Incluído o campo CPF na exportação CSV da listagem das inscrições
+* Ajustado na Pré-visualização do administrador quando habilitado a trilha de conhecimento
+* Ajuste na exclusão de menu na opção Menu Portal
+* [Elore Pay]Implementações Técnicas para liberação da modalidade antecipação 
+
 ## #Versão 201907 em 03/06/2019
 
 * Criada a possibilidade de exportar a Lista de Espera
