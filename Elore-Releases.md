@@ -1,3 +1,6 @@
+## #Versão 201909 em 10/06/2019
+* Criada a possibilidade de solicitar aceite aos termos de adesão da Organização
+
 ## #Versão 201908 em 06/06/2019
 
 * Incluído o campo CPF na exportação CSV da listagem das inscrições
