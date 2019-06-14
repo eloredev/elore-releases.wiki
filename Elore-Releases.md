@@ -1,3 +1,11 @@
+## #Versão 201910 em 14/06/2019
+
+* [Elore Pay] Criada possibilidade do admin definir quem assumirá juros de parcelamento
+* [Elore Pay] Criada possibilidade de determinar quantidade máxima de parcelamento no pagamento
+* Ajuste na geração da exportação CSV do Relatório Financeiro
+* Ajuste na exibição do CPF na exportação CSV da listagem de inscrições
+* Ajuste no percentual de conteúdo liberado para turmas abertas com liberação de atividades programadas
+
 ## #Versão 201909 em 10/06/2019
 * Criada a possibilidade de solicitar aceite aos termos de adesão da Organização
 
