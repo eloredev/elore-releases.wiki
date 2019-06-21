@@ -1,3 +1,11 @@
+## #Versão 201911 em 19/06/2019
+
+* Criado opção "responder para" na área de Mensagens
+* Criado a possibilidade de ordenar a visualização das turmas na área Meus Cursos
+* Ajustes na tela de login(login com facebook)
+* Ajustes na exibição de mensagens do fórum em Webinar
+* Ajustes técnicos na área de vídeos
+
 ## #Versão 201910 em 14/06/2019
 
 * [Elore Pay] Criada possibilidade do admin definir quem assumirá juros de parcelamento
