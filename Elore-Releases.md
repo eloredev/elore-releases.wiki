@@ -1,3 +1,17 @@
+## #Versão 201914 em 25/06/2019
+* Atualização do Paperclip
+* Ajuste na configuração de Pagamento Elore Pay
+
+## #Versão 201913 em 24/06/2019
+
+* Ajustes no checkout Elore Pay
+* Ajustes no relatório de Recebimentos Elore Pay
+* Criado novo tema com área de respeito maior: Girassol (Logotipo Verticalizado)
+
+## #Versão 201912 em 21/06/2019
+
+* Ajuste técnico na área de vídeos
+
 ## #Versão 201911 em 19/06/2019
 
 * Criado opção "responder para" na área de Mensagens
