@@ -1,3 +1,6 @@
+## #Versão 201917 em 03/07/2019
+* Disponibilizada a exibição do tempo de duração dos vídeos que estão no Elore Vídeos
+
 ## #Versão 201916 em 02/07/2019
 * Ajustes na liberação do certificado da modalidade presencial
 * Ajustes no recurso Termos de Adesão
