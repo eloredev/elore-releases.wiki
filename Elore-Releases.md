@@ -1,3 +1,10 @@
+## #Versão 201916 em 02/07/2019
+* Ajustes na liberação do certificado da modalidade presencial
+* Ajustes no recurso Termos de Adesão
+
+## #Versão 201915 em 01/07/2019
+* Ajuste no envio de atividade para outra etapa
+
 ## #Versão 201914 em 25/06/2019
 * Atualização do Paperclip
 * Ajuste na configuração de Pagamento Elore Pay
