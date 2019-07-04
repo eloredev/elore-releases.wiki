@@ -1,3 +1,9 @@
+## #Versão 201918 em 04/07/2019
+* Ajustes na visualização do curso quando utilizado trilha de conhecimento
+* Ajuste na exibição de vídeos com status indisponível
+* Ajuste na configurações pagamentos - Elore Pay
+* Ajuste nos campos informados na Minha Organização
+
 ## #Versão 201917 em 03/07/2019
 * Disponibilizada a exibição do tempo de duração dos vídeos que estão no Elore Vídeos
 
