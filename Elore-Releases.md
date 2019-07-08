@@ -1,3 +1,10 @@
+## #Versão 201919 em 05/07/2019
+* Criada possibilidade de notificar aluno sobre o fim do período de acesso 
+* Criada possibilidade de ordenar as perguntas da Pesquisa de Satisfação
+* Criado novo tema: Framboesa
+* Ajuste na criação de novo modelo de certificado
+* Ajuste no relatório de recebimento Elore Pay
+
 ## #Versão 201918 em 04/07/2019
 * Ajustes na visualização do curso quando utilizado trilha de conhecimento
 * Ajuste na exibição de vídeos com status indisponível
