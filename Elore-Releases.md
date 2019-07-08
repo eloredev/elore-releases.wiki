@@ -1,3 +1,6 @@
+## #Versão 201920 em 08/07/2019
+Adicionada a duração no rodapé dos vídeos na área de vídeos 
+
 ## #Versão 201919 em 05/07/2019
 * Criada possibilidade de notificar aluno sobre o fim do período de acesso 
 * Criada possibilidade de ordenar as perguntas da Pesquisa de Satisfação
