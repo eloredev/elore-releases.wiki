@@ -1,5 +1,12 @@
+## #Versão 201921 em 09/07/2019
+* Criada notificação para administrador que há novo cadastro na fila de espera
+* [Api Cupom]Criada a possibilidade de listagem de unidades
+* [Api Cupom]Criada a possibilidade de listagem de categorias
+* Ajuste no relatório financeiro filtrado a partir do Dashboard
+
+
 ## #Versão 201920 em 08/07/2019
-Adicionada a duração no rodapé dos vídeos na área de vídeos 
+* Adicionada a duração no rodapé dos vídeos na área de vídeos 
 
 ## #Versão 201919 em 05/07/2019
 * Criada possibilidade de notificar aluno sobre o fim do período de acesso 
