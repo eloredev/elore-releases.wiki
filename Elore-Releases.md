@@ -1,3 +1,7 @@
+## #Versão 201922 em 12/07/2019
+* Criado Webhooks para viabilizar o disparo da notificação do conclusão do curso
+* Ajuste no relatório financeiro
+
 ## #Versão 201921 em 09/07/2019
 * Criada notificação para administrador que há novo cadastro na fila de espera
 * [Api Cupom]Criada a possibilidade de listagem de unidades
