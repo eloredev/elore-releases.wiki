@@ -1,3 +1,10 @@
+## #Versão 201923 em 16/07/2019
+* Criado Relatório Leads Ativos 
+* Criado recurso Criar, Excluir e Listar Cupons via API
+* Ajuste no relatório do root
+* Ajuste na visualização dos dados(exibe na vitrine) da grid cursos 
+
+
 ## #Versão 201922 em 12/07/2019
 * Criado Webhooks para viabilizar o disparo da notificação do conclusão do curso
 *  Ajuste no relatório financeiro filtrado a partir do Dashboard - Pendentes Hoje/Mês
