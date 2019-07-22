@@ -1,3 +1,8 @@
+## #Versão 201924 em 18/07/2019
+* Ajustes no checkout Elore Pay para compras parceladas
+* Ajuste no envio de atividades para outra etapa
+
+
 ## #Versão 201923 em 16/07/2019
 * Criado Relatório Leads Ativos 
 * Criado recurso Criar, Excluir e Listar Cupons via API
