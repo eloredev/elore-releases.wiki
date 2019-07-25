@@ -1,3 +1,6 @@
+## #Versão 201925 em 22/07/2019
+* Ajuste na contabilização dos alunos ativos
+
 ## #Versão 201924 em 18/07/2019
 * Ajustes no checkout Elore Pay para compras parceladas
 * Ajuste no envio de atividades para outra etapa
