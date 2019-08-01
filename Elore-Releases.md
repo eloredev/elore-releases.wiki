@@ -1,3 +1,7 @@
+## #Versão 201926 em 25/07/2019
+* Ajuste na alteração da foto de perfil aluno
+* Melhoria na performance do relatório Leads Ativos
+* Melhorias Técnicas
 ## #Versão 201925 em 22/07/2019
 * Ajuste na contabilização dos alunos ativos
 
