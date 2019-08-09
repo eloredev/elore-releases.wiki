@@ -1,3 +1,9 @@
+## #Versão 201928 em 06/08/2019
+* Reliberação do Relatório Leads Ativos
+
+## #Versão 201927 em 02/08/2019
+* Ajuste no recurso Exibir somatório de tempo Elore vídeos
+
 ## #Versão 201926 em 25/07/2019
 * Ajuste na alteração da foto de perfil aluno
 * Melhoria na performance do relatório Leads Ativos
