@@ -1,3 +1,9 @@
+## #Versão 201929 em 09/08/2019
+* Melhorias no Relatório de Recebimentos Elore Pay
+* Implementações de novas mensagens de retorno no checkout Elore Pay
+* Ajustes Técnicos 
+
+
 ## #Versão 201928 em 06/08/2019
 * Reliberação do Relatório Leads Ativos
 
