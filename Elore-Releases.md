@@ -1,3 +1,8 @@
+## #Versão 201930 em 16/08/2019
+* Ajuste na listagem de inscrições
+* Alterado o título do vídeo de apresentação do pacote
+* Ajuste técnico na comunicação com PJ Bank
+* Ajustes técnicos no relatório de Recebimentos Elore Pay
 ## #Versão 201929 em 09/08/2019
 * Melhorias no Relatório de Recebimentos Elore Pay
 * Implementações de novas mensagens de retorno no checkout Elore Pay
