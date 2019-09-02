@@ -1,3 +1,11 @@
+## #Versão 201931 em 30/08/2019
+* Ajuste na validação da alteração do período de acesso das turmas 
+* Ajuste técnico no fluxo de pagamento usando checkout Elore Pay
+* Criação da View para geração do Painel BI Health Score
+* Migração para novo serviço de banco de dados: **Aurora**
+
+***
+
 ## #Versão 201930 em 16/08/2019
 * Ajuste na listagem de inscrições
 * Alterado o título do vídeo de apresentação do pacote
@@ -167,3 +175,4 @@
 * Pequenos ajustes e melhorias técnicas 
 * Criado o recurso confirmação de presença para cursos presenciais
 * Liberação da Parte 2 da Documentação API
+***
