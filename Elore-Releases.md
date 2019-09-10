@@ -1,3 +1,7 @@
+## #Versão 201932 em 05/09/2019
+* Adicionado novo campo no root para informar dados de leads do plano.
+* Atualizações Aurora
+
 ## #Versão 201931 em 30/08/2019
 * Ajuste na validação da alteração do período de acesso das turmas 
 * Ajuste técnico no fluxo de pagamento usando checkout Elore Pay
