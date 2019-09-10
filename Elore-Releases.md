@@ -1,3 +1,8 @@
+## #Versão 201933 em 10/09/2019
+* [Elore Pay]Ajuste no e-mail automático de Pedido Realizado - Boleto
+* [Conpass]Criado novo atributo para utilização no conpass para definir se cliente tem Elore Pay
+* Ajuste na validação ao realizar a exclusão de etapa
+
 ## #Versão 201932 em 05/09/2019
 * Adicionado novo campo no root para informar dados de leads do plano.
 * Atualizações Aurora
