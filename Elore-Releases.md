@@ -1,3 +1,8 @@
+## #Versão 201934 em 12/09/2019
+* Alterado layout do checkout Elore Pay
+* Ajuste na função recompra quando utilizado gateway Elore Pay
+* Ajuste na nomenclatura da função ordenar etapas
+
 ## #Versão 201933 em 10/09/2019
 * [Elore Pay]Ajuste no e-mail automático de Pedido Realizado - Boleto
 * [Conpass]Criado novo atributo para utilização no conpass para definir se cliente tem Elore Pay
