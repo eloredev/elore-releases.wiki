@@ -1,7 +1,7 @@
 ## #Versão 201935 em 16/09/2019
 * Criado visualização de Leads Ativos na Dashboad
 * Ajuste na lógica de cancelamento de matricula
-* Implementação Técnica para tratativa de SMTP
+* Implementação Técnica para tratativa de erros com SMTP personalizado
 
 
 
