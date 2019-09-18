@@ -1,3 +1,10 @@
+## #Versão 201935 em 16/09/2019
+* Criado visualização de Leads Ativos na Dashboad
+* Ajuste na lógica de cancelamento de matricula
+* Implementação Técnica para tratativa de SMTP
+
+
+
 ## #Versão 201934 em 12/09/2019
 * Alterado layout do checkout Elore Pay
 * Ajuste na função recompra quando utilizado gateway Elore Pay
