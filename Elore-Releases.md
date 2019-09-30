@@ -1,6 +1,18 @@
+## #Versão 201939 em 25/09/2019
+* Removido do checkout pergunta: "Deseja continuar compra do curso"
+## #Versão 201938 em 24/09/2019
+* Atualização dos e-mails utilizados nas credenciais Elore Pay
+* Ajuste no totalizador do relatório de Recebimentos Elore Pay
+* Ajuste na opção excluir Unidade
+## #Versão 201937 em 23/09/2019
+* Ajuste na configuração de credencial Elore Pay quando utilizado a opção "Já sou cadastrado"
+
+## #Versão 201936 em 21/09/2019
+* [Técnico] Criado step no deploy para copiar os arquivos do CK Editor
+
 ## #Versão 201935 em 19/09/2019
 * Ajuste na recompra quando solicitando campo obrigatório
-* Ajuste no cadastro de dados de credenciamento Elore Pay- E-mail
+* Alteração na forma de registro do cadastro de dados de credenciamento Elore Pay- E-mail
 * Criado o recurso Estorno de Pagamento - Elore Pay
 ## #Versão 201936 em 18/09/2019
 * Criação da view Health Score e Automação de rotinas
