@@ -1,3 +1,7 @@
+## #Versão 201940 em 30/09/2019
+* Criado a opção **Reteste** para atividade do tipo prova
+* Criado relatório Leads Ativos no Root
+* Criado a opção de definir plano do tipo revenda
 ## #Versão 201939 em 25/09/2019
 * Removido do checkout pergunta: "Deseja continuar compra do curso"
 ## #Versão 201938 em 24/09/2019
