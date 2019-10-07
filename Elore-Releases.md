@@ -1,3 +1,8 @@
+## #Versão 201942 em 04/10/2019
+* Ajuste no timezone para o relatório de Leads Ativos
+* Ajuste no CK Editon - Opção Plugin de Colorbutton
+* [Feature Revenda]Remoção de menus para revendedor
+
 ## #Versão 201941 em 03/10/2019
 * Ajuste realizado no tema Girassol(Logotipo verticalizado)
 * Criado relatório de transações não finalizadas - Elore Pay(oculto)
