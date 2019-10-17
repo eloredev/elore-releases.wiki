@@ -1,4 +1,11 @@
-## #Versão 201942 em 04/10/2019
+## #Versão 201943 em 14/10/2019
+* Correção no kendo - Listagem de Cupons e Áreas de Destaque
+## #Versão 201943 em 10/10/2019
+
+* Corrigido no carregamento da tela quando clicado no botão amostra
+* Melhorias técnicas 
+
+## #Versão 201942 em 07/10/2019
 * Ajuste no timezone para o relatório de Leads Ativos
 * Ajuste no CK Editon - Opção Plugin de Colorbutton
 * [Feature Revenda]Remoção de menus para revendedor
