@@ -1,5 +1,6 @@
-## #Versão 201943 em 14/10/2019
+## #Versão 201944 em 14/10/2019
 * Correção no kendo - Listagem de Cupons e Áreas de Destaque
+
 ## #Versão 201943 em 10/10/2019
 
 * Corrigido no carregamento da tela quando clicado no botão amostra
