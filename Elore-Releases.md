@@ -1,3 +1,9 @@
+## #Versão 201945 em 22/10/2019
+
+* Ocultado opção Configurações>Pagamentos quando plano for de revenda
+* Removido cache da rota intencao_compra/dados_obrigatorios/turma/
+* Removido margens adicionadas ao layout de certificados customizados 
+
 ## #Versão 201944 em 14/10/2019
 * Correção no kendo - Listagem de Cupons e Áreas de Destaque
 
