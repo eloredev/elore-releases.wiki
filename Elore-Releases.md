@@ -1,3 +1,10 @@
+## #Versão 201947 em 29/10/2019
+* Permitir chegar ao checkout do ElorePay passando a querystring como email
+
+## #Versão 201946 em 28/10/2019
+* Corrigido para que o vídeo de apresentação de pacote seja exibido na rota intenção de compra 
+* [Revenda]Liberado configuração de credenciamento Elore Pay no Root
+* [Revenda]Criado Menu Central de Ajuda
 ## #Versão 201945 em 22/10/2019
 
 * Ocultado opção Configurações>Pagamentos quando plano for de revenda
