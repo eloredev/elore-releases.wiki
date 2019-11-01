@@ -240,9 +240,9 @@
 
 * Ajuste na definição do período de acesso e inscrições de turmas fechadas 
 * Ajuste na alteração de valor de Pacotes
-* Ajuste no upload de imagem de c
+* Ajuste no upload de imagem de certificado
 ***
-ertificado
+
 * Ajuste na configuração da credencial de pagamento
 * Ajustes e melhorias no Elore Pay
 * Ajuste na visualização Mobile
